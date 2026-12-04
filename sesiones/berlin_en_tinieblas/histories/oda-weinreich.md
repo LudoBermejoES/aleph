@@ -79,3 +79,7 @@ Julia le pasó la bola de cristal para que la sujetara, y no pudo decir más que
 Dentro de la bola volvió a ser ella misma, separada de Liandra, y lo primero que hizo fue esconderse detrás de Julia y pedirle que no la dejara acercarse. Cuando Liandra besó a Julia, por primera vez en su vida se puso de protectora: le cogió la mano a su mentora y se plantó delante.
 
 Se defendió de la parálisis a su manera: puso Billie Jean en el móvil y fue cantándola y bailándola, mal, mientras cada pisada con Materia convertía el suelo blanco en una baldosa de fractales de colores, hasta llegar a las puertas de marfil.
+
+## Sesión del 3 de diciembre de 2026 — Llevo muchos años solo
+
+Apoyó con Mente a Julia en la búsqueda de otras mentes dentro del salón de arcos. En el festín comió mucho, hasta que Julia la frenó delante del sushi. Fue la primera en dormirse, tras unas doce horas. Roland vio con Vida que el lazo con Liandra es una simbiosis: Liandra no le quita la vida.

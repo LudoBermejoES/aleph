@@ -47,3 +47,7 @@ En La Capilla se sirvió el bourbon de Julia y animó a entrar: lo peor sería q
 Dentro de la bola tuvo por fin su propio cuerpo: metro ochenta de músculo, piel blanca, pelo negro con barro azul, tatuajes azules, un pecho cortado y desnuda. Saludó a cada uno a su manera — un golpe de pecho a Salvador, reverencias a Philip y a Otto — y besó a Julia, a quien explicó que es sacerdotisa de la Morrigan criada entre guerreras y que le parece hermosa. Oda, separada de ella, no la quiso cerca.
 
 Para no quedarse de piedra se abrió dos llagas en las manos y dejó caer la sangre: a su paso crecía la hierba entre las piedras perfectas y se agostaba tres pasos después. Le dio lo justo para llegar, desangrándose, a las puertas de marfil.
+
+## Sesión del 3 de diciembre de 2026 — Llevo muchos años solo
+
+Con el punto de Correspondencia que da aquel lugar buscó a Ibrahim y lo encontró: su esencia vital, no su espíritu, está en ese espacio pero no en esa planta. Contó a Salvador que Ibrahim fue el más fiel de los amigos de su primera cábala, un explorador que amaba las culturas y su comida. Bebió mucho vino. Derramó un ánfora sobre el suelo y con Materia levantó una figura de Ibrahim tal como lo recordaba; cuando Roland le dio vida, Ibrahim habló a través de ella. Quizá sea ella quien sepa cómo crear el vínculo que Ibrahim no sabe dar.

@@ -121,3 +121,7 @@ Pidió que Julia no llamara sola a la bola y entró en ella declarando que tiene
 Dentro de la bola miró con Espíritu a Oda y a Liandra, separadas cada una en su cuerpo, y algo no le cuadró: un avatar dividido que se junta no se separa, y entre esas dos mitades hay algo que les impide unirse de verdad. Notó que allí no hay entropía, ni azar ni degradación: un lugar en éxtasis, muerto sin ser de los suyos.
 
 No quiso destrozar nada en casa ajena. En vez de eso buscó con Entropía lo que no fuera del todo estático, y aunque sacó dos unos encontró un mapa escondido dentro del mapa, un camino que alguien había escrito, y llevó por él a la cábala aliviando la presión que los aplastaba. Ante las puertas de marfil aprovechó la Correspondencia de más para mapear su dibujo.
+
+## Sesión del 3 de diciembre de 2026 — Llevo muchos años solo
+
+Mapeó el lugar con Correspondencia junto a Philip y se quedó helado: cada arco y cada columna son un portal, centenares de ellos, a lugares de nuestro mundo. Comprobó con Cardinal y Espíritu que la comida era normal. Cuando el constructo de Ibrahim ofreció abrir una puerta, Otto pidió su casa y vio encenderse en su cabeza el camino, a cinco minutos. Dejó en la mesa el dónut que le ofreció Salvador.

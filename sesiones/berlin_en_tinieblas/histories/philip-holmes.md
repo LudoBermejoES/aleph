@@ -85,3 +85,7 @@ Dentro de la bola de cristal fue quien le puso nombre: es un **Aleph**, el punto
 La ciudad blanca de la bola le pareció su casa: proporción áurea exacta, ángulos perfectos, círculos que lo son se miren desde donde se miren. Por eso lo pasó peor que nadie. La resonancia del lugar es exactamente la que él busca y no pudo imponerle un orden mejor; el traje de época que le puso Liandra se le endureció con bordes blancos y se quedó parado, y algo le pasó entonces que se ha guardado para sí.
 
 Cuando levantó la cabeza, usó Fuerzas, Cardinal y Entropía para reventar todo lo que tenía alrededor a cada paso, algo tan caótico que nadie de la cábala le había visto hacer nunca. No lo disfrutó. Llegó con los demás a las puertas de marfil, donde cada uno se vio tallado como le gustaría ser.
+
+## Sesión del 3 de diciembre de 2026 — Llevo muchos años solo
+
+Mapeó con Correspondencia junto a Otto el nexo de portales del salón. No comió nada; estudió la mesa y, con un solo éxito, vio el patrón: los platos parten de Roma y se extienden por el mundo en una espiral áurea. Cuando Ibrahim explicó que dejar algo propio en aquel lugar daría acceso a su posición, lo entendió mejor que nadie: un hermético no deja ni un pelo. Ayudó a Salvador con las fórmulas de entrelazamiento para crear un vínculo con Ibrahim.

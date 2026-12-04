@@ -89,3 +89,7 @@ En La Capilla le acercó a la bola su contador Geiger: es levemente radiactiva, 
 Se presentó a Liandra con la mano tendida y ella le respondió agarrándole el antebrazo y con un golpe de pecho; se fue ruborizado. Dentro de la bola le fascinó la ciudad perfecta: con una percepción de Materia y la lupa del móvil vio los átomos alineados con escuadra, sin la chispa de la vida que está en la excitación de los electrones, y quiso quedarse a experimentar hasta que Julia se lo cargó en brazos.
 
 Se defendió de la parálisis como sabe: un montaje para irse dando calambrazos con la electricidad estática mientras se comía una barrita del taparrabos de He-Man. Ante las puertas de marfil fue el único que se preguntó por qué hay marfil, orgánico por fuerza, en un mundo inorgánico, y se puso a picarlo hasta que lo arrastraron de la oreja.
+
+## Sesión del 3 de diciembre de 2026 — Llevo muchos años solo
+
+Preguntó a Liandra quién era Ibrahim. En el festín buscó, por la ciencia, lo peor de la mesa: con siete éxitos encontró una latita de tiburón podrido islandés que olía a veinte metros, y repitió. Mezcló anchoas con leche condensada y pidió a Julia el plato coreano más picante. Propuso que Ibrahim les abriera una puerta al centro neurálgico de la Tecnocracia y le preguntó por la Tierra hueca, que Ibrahim se negó a confirmar para no quitarle el descubrimiento. Al final dibujaba en el suelo fórmulas de entrelazamiento cuántico con Philip para crear un vínculo con Ibrahim.

@@ -59,3 +59,7 @@ En La Capilla apoyó a Julia para llamar a la puerta de la bola: la pulió con e
 ## Sesión del 26 de noviembre de 2026 — Es tan perfecto que está paralizado
 
 Dentro de la bola estuvo nervioso desde el primer momento: aquella ciudad perfecta es lo contrario de lo natural, sin fluidos, sin curvas sobre curvas, sin vida. Caminó con la cábala durante horas hasta las puertas de marfil.
+
+## Sesión del 3 de diciembre de 2026 — Llevo muchos años solo
+
+Al entrar en el salón de arcos miró con Vida: todos vivos, y entre Liandra y Oda una simbiosis en la que Liandra no le quita la vida a Oda. Olió un festín a lo lejos y guió a la cábala hasta él como un cerdo trufero. Entre los platos encontró tubérculos y semillas antiguas, quizá extintas, y guardó semillas con respeto. Al abrir su mente le habló Ibrahim: «Creí que te gustaría. Llevo muchos años solo», y le mostró escenas de su vida buscando semillas, como si lo hubiera observado durante años. Roland hizo crecer una semilla y comió su fruto, y el lugar respondió con alegría. Después dio vida al constructo de vino de Liandra metiéndole una semilla en la boca y haciéndola crecer con Vida, y a través de él habló Ibrahim.
