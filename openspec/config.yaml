@@ -1,4 +1,4 @@
-schema: spec-driven
+schema: spec-beads
 
 context: |
   Project: Aleph - A TTRPG Campaign Management Suite (named after the Borges short story)
@@ -27,3 +27,7 @@ rules:
     - Every change MUST include a testing group with unit tests (Vitest), integration tests (Vitest + running server), and E2E tests (Playwright) where applicable — skip a level only if there is a clear reason (e.g. pure UI with no logic = no unit test needed)
     - If the change affects any server API endpoint, auth flow, or data model, include tasks to update: (1) aleph-cli commands in cli/src/commands/, (2) docs/claude-skill.md (shareable skill, uses "aleph"/"npx aleph-cli"), (3) .claude/skills/aleph-cli/SKILL.md (local skill, uses "node .../cli/bin/aleph.js", bump version in frontmatter) — both skill files must always be updated together
     - Verification tasks (build, test, lint) should be the final group
+  beads:
+    - Same rules as tasks (concrete, foundational work first, a testing group per change, the CLI and both aleph-cli skill files when an endpoint, auth flow or data model changes), as beads issues instead of checkboxes
+    - Each issue is small (max ~2h) with acceptance criteria saying how to verify it (the exact test file or command); beads that touch the same files are chained with bd dep add
+    - Every epic has one owner-check bead (what the owner checks in the running app) that depends on all the others

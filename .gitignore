@@ -1,7 +1,6 @@
 # IDE / local tool config
 .vscode/settings.json
 .vscode/settings-local.json
-.claude/settings.json
 .claude/settings.local.json
 .claude/settings-local.json
 
@@ -58,3 +57,13 @@ var/
 tests/fixtures/*.tldr
 tests/fixtures/*.zip
 .playwright-cli
+
+# Agent workflow (scripts/agent-workflow in the wod20 root)
+.claude/worktrees/
+
+# Beads / Dolt files (added by bd init)
+.dolt/
+*.db
+.beads-credential-key
+.beads/proxieddb/
+*.gate.lock*

@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "aleph",
+  "project_id": "19504466-119c-46ed-a3c5-5fca9f3395ec"
+}

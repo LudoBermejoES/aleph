@@ -8,3 +8,16 @@ server/db/migrations
 logs
 vendor
 .playwright-cli
+
+# Agent workflow (scripts/agent-workflow in the wod20 root)
+.claude/agents/implementer.md
+.claude/agents/integrator.md
+.claude/agents/reviewer.md
+.claude/workflows/
+.claude/skills/beads/
+.claude/skills/verify-ui/
+.claude/settings.json
+openspec/schemas/spec-beads/
+
+# Agent workflow (scripts/agent-workflow in the wod20 root)
+.beads/
