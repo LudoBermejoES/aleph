@@ -77,3 +77,9 @@ Con Tark, por ser los dos que habían explorado el campamento, le tocó decidir 
 En combate trabajó la ballesta como debe: fijar presa sobre un objetivo, disparar, y moverse a cubierto para recargar con su habilidad, lo que le costó un par de turnos de ir y venir hasta encontrar un sitio con cobertura de verdad. Falló más de lo que acertó. Nali le pasó orientación dos veces.
 
 Fue él quien, terminado el combate, empezó a sacarle al prisionero lo que de verdad importaba: que el campamento del Señor de las Astas es un fuerte y no un claro, que no se entra como allí, que hay contraseña, y que había un tipo encerrado en un sótano. Preguntó también por los caballos —no hay— y por si el licor lo llevaban ellos o venían a recogerlo. Vienen a recogerlo.
+
+## Sesión del 1 de noviembre de 2026 — Un gremlin es un dragón
+
+Fue el más firme en no soltar a los prisioneros hasta haber terminado: soltarlos era mandarlos a dar el aviso. Les ofreció quedarse atados a un árbol en la espesura, a la espera de los lobos, y le preguntó a Nali si algún hereje de su culto podía ser el hombre que controla al Astado. Prefería ir directamente al fuerte: no le gustan las minas, huelen a cerrado.
+
+Montó el campamento la primera noche y cazó con éxito la segunda. En el camino al sicomoro fue delante: con quince en percepción se quedó con el pie en el aire sobre una trampa de lazo, y llevó al grupo por un sendero limpio entre las demás. Buscó sin suerte una entrada en la base de la colina y apuntó que el árbol podía estar hueco. Fue el primero en bajar al agujero, y el único de los tres primeros que llegó abajo de pie. Lo último que hizo fue ver unos ojitos, y otros, y otros —dos ciempiés gigantes y un mitflit— y sacar la cantimplora para rociarlos de agua.

@@ -75,3 +75,9 @@ Lo que le movió el resto del combate no fue táctico. Uno de los bandidos le ll
 Fue suya la jugada que salvó algo del desastre: en vez de atacar al último bandido en pie, lo inmovilizó con una tirada de atletismo de quince, y ese fue el prisionero del que sacaron toda la información. Le hizo la pregunta que de verdad le importaba —si sabía cocinar— y le contestaron que no, que ellos roban raciones.
 
 Descubrió además que el conjuro de curación que se pilló al subir de nivel «porque era gratis» también funciona sobre uno mismo: seis puntos.
+
+## Sesión del 1 de noviembre de 2026 — Un gremlin es un dragón
+
+Volvió a leer el resumen de la sesión anterior y, en la discusión sobre los prisioneros, fue el partidario de soltarlos: eran unos mindundis. Cuando nadie supo qué era un gremlin estrenó recordar conocimiento, una habilidad que nunca había usado, y pifió: desde entonces está convencido de que un gremlin es un dragón del tamaño de un carromato, y nadie ha conseguido sacarlo de ahí.
+
+Hizo la equivalencia de las nueve botellas de licor de hierbas —cincuenta y siete— y a las cinco y media de la mañana seguía con sus katas. Descubrió que no tiene supervivencia sino subsistir, que no sirve para cazar. Caminando hacia el sicomoro con la vista en el cielo, buscando dragones voladores, tropezó con el primer cadáver de kobold. Encontró con un veinticuatro en percepción la entrada entre las raíces, y se quedó arriba con Tark para descolgar al resto.

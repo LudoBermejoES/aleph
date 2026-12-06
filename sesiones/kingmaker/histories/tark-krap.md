@@ -87,3 +87,9 @@ Un segundo después alguien recordó en voz alta que había que capturarla viva,
 > «Pues efectivamente, el goblin se ha emocionado, que es muy goblin.»
 
 Saqueó el cuerpo: dos hachas corrientes, una armadura mala, un amuleto y una poción de curación que no le sirvió de nada a su dueña y que él se quedó. El dinero, al común. También se pidió para sí la caja de madera que suena a música al abrirla y el licor de hierbas. Cuando propusieron matar al prisionero que ya tenían, fue él quien dijo que no.
+
+## Sesión del 1 de noviembre de 2026 — Un gremlin es un dragón
+
+Los dos prisioneros seguían aterrados por su veinticuatro en intimidación de la sesión anterior, y Laughlin lo usó de amenaza: o hablaban, o les ponía a cantar con el goblin. Su propuesta para ellos fue la más práctica: llevarlos al fuerte y que lucharan del lado del grupo, porque si los veían con ellos los iban a matar igual. Cortarles el cuello le parecía feo.
+
+Dejó claro que solo su familia puede llamarle salvaje, y que a cualquier otro le corta la cabeza; el grupo entendió que ellos entran en la familia. Votó por no atravesar el bosque, porque tiene bichos. Camufló el campamento la segunda noche y, en el sicomoro, se quedó arriba con Sim Sim, los dos fuertes, para descolgar a los demás. Le prometió al enano llevarlo de la mano si la mina le agobiaba.

@@ -63,3 +63,9 @@ Organizó las guardias de la primera noche con éxito. En el puente, una tirada 
 Se unió al grupo después del ataque nocturno, cuando ya estaba resuelto. Montó el campamento grande, organizó las guardias —una de ellas con un crítico— y propuso cartografiar la zona: poco más que espacio y un puente medio caído pero reparable. Esa noche la comida salió sólo normal, la primera sin consecuencias en una semana.
 
 En el vendaval sacó un dieciocho en Supervivencia y encontró refugio para su grupo. En la víspera del asalto, con su escudo, es uno de los dos que recibirán primero.
+
+## Sesión del 1 de noviembre de 2026 — Un gremlin es un dragón
+
+Volvió a la mesa después de una sesión fuera, protestando porque los PX se reparten cuando él no está. Planteó qué hacer con los prisioneros —llevárselos y arriesgarse a que gritaran para congraciarse con el Astado, o dejarlos atados a su suerte— y se apuntó a los gremlins: una mina es información importante.
+
+En el sicomoro revisó todo lo que colgaba de las ramas bajas en busca del anillo de Svetlana: basura. Lo bajaron el primero por el agujero, con su visión en la oscuridad: olió la carroña, oyó las risas más cerca, calculó unos quince metros con un túnel abajo y pidió que lo subieran. En la bajada de verdad falló el atletismo y se cayó seis metros: nueve puntos de daño, más de lo que le habían hecho en toda la campaña.

@@ -79,3 +79,9 @@ Llegó tarde y a trompicones —el router le tiró tres veces antes de que consi
 Su aportación de después es la que puede acabar valiendo algo. Probó el licor de hierbas del botín —ocho botellas, protegidas con las pieles, que es por donde empezó a sospechar— y dictaminó que es notablemente bueno para el sitio donde están: no tan bueno como el de su familia, pero demasiado limpio para ser robado. Cree que está comprado. Y propuso no bebérselo entero, sino llevárselo a Oleg y Svetlana para fomentarles el negocio.
 
 Preguntó también de dónde salía, y la respuesta fue que es para el Señor de las Astas, que es un borracho.
+
+## Sesión del 1 de noviembre de 2026 — Un gremlin es un dragón
+
+Con un diecisiete en Sociedad vio a los dos prisioneros cruzar una mirada cuando se mencionó el fuerte, y con una intimidación de catorce —y la amenaza de ponerles a cantar con el goblin— les sacó lo que les daba miedo: el Astado se mueve de un modo que no es natural. Su idea para ellos era que cavaran letrinas.
+
+Con su conjuro de maestro del saber estudió el emblema de los amuletos: no le sonó a ninguna orden política, sino a una versión deformada del culto de Erastil. Apoyó ir antes al sicomoro y a la mina, porque todo lo que dé dinero a un futuro territorio es bueno, y porque sospecha que Svetlana tiene más influencia de la que aparenta. Falló la actuación de la segunda noche, le pasó a Gael la doble tirada que le dio el crítico con los mitflits, se ofreció a animar la batida cantando y bajó en la primera tanda para que los fuertes se quedaran arriba. Sacó un siete y se cayó: cuatro puntos de daño, y según él un ruido de zanfoña rodando por una pendiente.

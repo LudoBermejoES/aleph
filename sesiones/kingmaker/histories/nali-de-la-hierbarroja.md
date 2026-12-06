@@ -63,3 +63,9 @@ Después del combate ejerció de curandera y de interrogadora a la vez, que es u
 > «Cuéntame dónde está el campamento de tu jefe, porque a lo mejor te mueres hoy.»
 
 Veinticuatro en intimidación. También se puso especialita con la botánica: no se cree que a esas latitudes crezca un sicómoro.
+
+## Sesión del 1 de noviembre de 2026 — Un gremlin es un dragón
+
+Se negó a que los prisioneros cocinaran: ella ya sabe, y un hombre con motivos para envenenarte no debería tocar la olla. Le sonó, con un diecinueve en naturaleza, que los gremlins son criaturas feéricas crueles que disfrutan robando; Laughlin cree que el emblema del Señor de las Astas es una deformación del culto de Erastil, su dios. Cada vez que se menciona el puente se le pone cara de cabreo.
+
+Cocinó las dos noches: una comida contundente que acabó con una semana de indisposición en el grupo, y un veinte la segunda noche. Se levanta a sus ritos al alba. En el sicomoro tiró detectar magia sin encontrar nada, y con un veinticuatro en naturaleza fue la que vio que el árbol no era tan viejo como para morirse así. Sacó la conclusión —los bichos están bajo las raíces— y organizó una batida sin admitir pegas. Encontró la entrada con otro veinticuatro.
