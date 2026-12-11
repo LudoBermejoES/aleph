@@ -245,9 +245,19 @@ Whole-project map (every repo, its check, its beads): `docs/agent-workflow.md` i
 Values for **this** repo (aleph): main branch `master`, full check `scripts/dev/check.sh`
 (what CI's `test` job runs: `format:check`, eslint, unit tests), beads in this repo (`.beads/`), OpenSpec changes `openspec/` of this repo.
 
-**Roles.** The main session is the **orchestrator**: it launches agents for implementation, review and
-research (in parallel when the work is independent), may do a one-line fix itself, and owns what
-agents cannot: UI checks (`verify-ui` skill), merges (via the `integrator`), closing beads,
+**Principles** (from Anthropic's ["Unhobbling agent harnesses"](https://claude.dev/blog/unhobbling-agent-harnesses/);
+re-read when the model changes and delete what no longer earns its cost). Give an agent the goal, the
+reason and the completion criteria (the bead's acceptance), not the steps; prescribe steps only where
+order matters (merges, regen, deploys). Check finished work once against those criteria, send back
+specific failures, cap retries. Delegation is a judgement call. A rule says when it applies and why.
+Boundaries stay hard: who merges, who pushes and deploys, who closes beads, the owner's checks. Agents
+report a broken harness (a missing file, a dead credential, a tool failing silently) instead of
+working around it.
+
+**Roles.** The main session is the **orchestrator**. It delegates when that pays: work that can run in
+parallel, work that needs a lot of context it does not need to keep, or a review that should not be
+anchored on its own reasoning. A change it can make and check in a few steps it makes itself. It owns
+what agents cannot: UI checks (`verify-ui` skill), merges (via the `integrator`), closing beads,
 pushing and deploying. **Implementers** (`implementer`, `isolation: worktree`) work in
 `.claude/worktrees/<name>` on branch `worktree-<name>`; they never push, deploy, bump versions,
 close beads or start the app. The **integrator** merges worktree branches into `master` one
