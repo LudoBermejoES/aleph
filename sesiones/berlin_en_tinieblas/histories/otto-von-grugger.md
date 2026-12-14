@@ -125,3 +125,7 @@ No quiso destrozar nada en casa ajena. En vez de eso buscó con Entropía lo que
 ## Sesión del 3 de diciembre de 2026 — Llevo muchos años solo
 
 Mapeó el lugar con Correspondencia junto a Philip y se quedó helado: cada arco y cada columna son un portal, centenares de ellos, a lugares de nuestro mundo. Comprobó con Cardinal y Espíritu que la comida era normal. Cuando el constructo de Ibrahim ofreció abrir una puerta, Otto pidió su casa y vio encenderse en su cabeza el camino, a cinco minutos. Dejó en la mesa el dónut que le ofreció Salvador.
+
+## Sesión del 10 de diciembre de 2026 — Yo creé el Aleph, pero el Aleph me atrapó
+
+Estuvo a favor de la prueba desde el principio: si se van, no pueden volver. A él le dijo Ibrahim que creó el Aleph, pero que el Aleph lo atrapó. Comió salchichas con puré, buscando algo familiar, y meditó en postura del loto hasta acabar meditando y roncando. Sin moverse, con dos éxitos en Cosmología, recordó el cuento del tren fantasma que sale de una estación de Londres a las 12:33 desde el andén norte hacia ningún lugar, y propuso preguntar en el otro mundo si la influencia de Tezgul llega a la Luna. En el Palacio de la Memoria encontró su Hoja Sedienta de Kali, leyó en la base de una bala de plata «I miss you, sweety», enseñó a Salvador el servidor de nLighten e intentó en vano llevarse las cartas del altar.

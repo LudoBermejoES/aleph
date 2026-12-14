@@ -51,3 +51,7 @@ Para no quedarse de piedra se abrió dos llagas en las manos y dejó caer la san
 ## Sesión del 3 de diciembre de 2026 — Llevo muchos años solo
 
 Con el punto de Correspondencia que da aquel lugar buscó a Ibrahim y lo encontró: su esencia vital, no su espíritu, está en ese espacio pero no en esa planta. Contó a Salvador que Ibrahim fue el más fiel de los amigos de su primera cábala, un explorador que amaba las culturas y su comida. Bebió mucho vino. Derramó un ánfora sobre el suelo y con Materia levantó una figura de Ibrahim tal como lo recordaba; cuando Roland le dio vida, Ibrahim habló a través de ella. Quizá sea ella quien sepa cómo crear el vínculo que Ibrahim no sabe dar.
+
+## Sesión del 10 de diciembre de 2026 — Yo creé el Aleph, pero el Aleph me atrapó
+
+Ibrahim, su viejo compañero, está atado al Aleph que él mismo construyó, y estaba de verdad preocupado por ella. Con cara de pena dijo que, por fortuna, en su cábala él era el único así. Pasó la noche bebiendo mano a mano con Roland un licor blanco y turbio hasta conseguir lo difícil: que dos maestros de Vida se emborracharan. Al entrar en el Palacio de la Memoria desapareció del lado de Oda.

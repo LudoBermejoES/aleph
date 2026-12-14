@@ -83,3 +83,7 @@ Se defendió de la parálisis a su manera: puso Billie Jean en el móvil y fue c
 ## Sesión del 3 de diciembre de 2026 — Llevo muchos años solo
 
 Apoyó con Mente a Julia en la búsqueda de otras mentes dentro del salón de arcos. En el festín comió mucho, hasta que Julia la frenó delante del sushi. Fue la primera en dormirse, tras unas doce horas. Roland vio con Vida que el lazo con Liandra es una simbiosis: Liandra no le quita la vida.
+
+## Sesión del 10 de diciembre de 2026 — Yo creé el Aleph, pero el Aleph me atrapó
+
+Al principio la conversación de Philip con Ibrahim le interesó, como científica, pero las matemáticas acabaron aburriéndola y se durmió con la cabeza en las piernas de Julia. Ya dentro de la prueba, sin magia y sin Liandra a su lado, fue ella quien leyó el letrero: Palacio de la Memoria, planta cero de ocho. Miró la revista Paradigma expuesta, reconoció la carta de la Muerte como del tarot de Mago, y en el cuadro del Proyecto Aurora vio un portátil con su nombre junto a la ficha del sujeto 165.

@@ -89,3 +89,7 @@ Cuando levantó la cabeza, usó Fuerzas, Cardinal y Entropía para reventar todo
 ## Sesión del 3 de diciembre de 2026 — Llevo muchos años solo
 
 Mapeó con Correspondencia junto a Otto el nexo de portales del salón. No comió nada; estudió la mesa y, con un solo éxito, vio el patrón: los platos parten de Roma y se extienden por el mundo en una espiral áurea. Cuando Ibrahim explicó que dejar algo propio en aquel lugar daría acceso a su posición, lo entendió mejor que nadie: un hermético no deja ni un pelo. Ayudó a Salvador con las fórmulas de entrelazamiento para crear un vínculo con Ibrahim.
+
+## Sesión del 10 de diciembre de 2026 — Yo creé el Aleph, pero el Aleph me atrapó
+
+Con cuatro éxitos en Cosmología dio una clase magistral en su pizarra: en los reinos de la mente se alzan torres que son epifanías, y quien sube hasta lo alto consigue la idea que guardan. Preguntó a Ibrahim por un patrón para reconocer a Tezgul y recibió la respuesta del antipatrón; a partir de ahí acabaron hablando en lenguaje puro de matemáticas y descubrió que Ibrahim tiene exactamente su mismo paradigma: su compañero del alma. Con dos éxitos en Ocultismo recordó, con orgullo británico, el tren de la medianoche de los magos victorianos hasta la estación Victoria de la cara oculta de la Luna, desaparecido en su primer viaje. Antes de decidir lo caló con Astucia más Empatía: no manipula, y está de verdad preocupado por ellos y por Liandra. Votó por la prueba. En el Palacio de la Memoria se recordó que lleva la carta de la Fortaleza en el pecho.

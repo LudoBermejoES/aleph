@@ -63,3 +63,7 @@ Dentro de la bola estuvo nervioso desde el primer momento: aquella ciudad perfec
 ## Sesión del 3 de diciembre de 2026 — Llevo muchos años solo
 
 Al entrar en el salón de arcos miró con Vida: todos vivos, y entre Liandra y Oda una simbiosis en la que Liandra no le quita la vida a Oda. Olió un festín a lo lejos y guió a la cábala hasta él como un cerdo trufero. Entre los platos encontró tubérculos y semillas antiguas, quizá extintas, y guardó semillas con respeto. Al abrir su mente le habló Ibrahim: «Creí que te gustaría. Llevo muchos años solo», y le mostró escenas de su vida buscando semillas, como si lo hubiera observado durante años. Roland hizo crecer una semilla y comió su fruto, y el lugar respondió con alegría. Después dio vida al constructo de vino de Liandra metiéndole una semilla en la boca y haciéndola crecer con Vida, y a través de él habló Ibrahim.
+
+## Sesión del 10 de diciembre de 2026 — Yo creé el Aleph, pero el Aleph me atrapó
+
+Pasó la noche en el Aleph bebiendo con Liandra un licor blanco y turbio, como dos maestros de Vida que consiguen emborracharse, y quiso ligar con ella. Dentro del Palacio de la Memoria reconoció que lo expuesto eran sus búsquedas, le contó a Salvador cómo empezó todo con el metro que explotaba en bucle, leyó en el altar algo sobre las veintidós cartas del poder, y propuso romper aquello para que saliera Raffela.
