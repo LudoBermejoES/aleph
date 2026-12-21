@@ -88,4 +88,4 @@ Montó el campamento la primera noche y cazó con éxito la segunda. En el camin
 
 Abajo, de pie y con la ballesta preparada, fue el único que intentó hablar antes de pelear. Se acordó de lo que Gael contó de los mitflits —que no soportan que los traten como inferiores—, vertió el agua de la cantimplora en el suelo y les dijo: «Antes de empezar quiero darle este tributo a vuestro árbol sagrado, señores». Las criaturas se quedaron mirando el charco, pero Gael, que no había oído nada, abrió las hostilidades.
 
-Siguió diciendo que venían en son de paz mientras los ataques le rebotaban en la armadura. Disparó la ballesta y sacó un crítico, pero los dados de ocho le dieron tres: le hizo poquita cosa al bicho. La sesión terminó con él a punto de recargar.
+Siguió diciendo que venían en son de paz mientras los ataques le rebotaban en la armadura. Su virote entró donde debía, pero no bastó para tumbar a nada. La sesión terminó con él a punto de recargar.

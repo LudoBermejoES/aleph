@@ -72,10 +72,10 @@ En el sicomoro revisó todo lo que colgaba de las ramas bajas en busca del anill
 
 ## Sesión del 20 de diciembre de 2026 — Ha sido por flipado
 
-Empezó la sesión boca abajo en el fondo del agujero, sin nada en las manos. Se levantó, desenfundó su escudo de acero y lo alzó justo a tiempo de ver rebotar tres ataques y los del ciempiés. Un mitflit le rodeó de canicas y, con un trece en reflejos contra dieciséis, se quedó torpe 2. Cuando la otra criatura le golpeó, el escudo se tragó el primer golpe y Dain estrenó el bloqueo agresivo de su nuevo nivel: la dejó desprevenida.
+Empezó la sesión boca abajo en el fondo del agujero, con las manos vacías. Se levantó, desenfundó su escudo de acero y lo alzó justo a tiempo: la lluvia de golpes de los mitflits y del ciempiés se estrelló contra él. Un mitflit le rodeó de canicas y le dejó trastabillando entre bolitas. Cuando la otra criatura le golpeó, el escudo se tragó el primer golpe y Dain le devolvió un empujón con él que la dejó desprevenida.
 
-En su siguiente turno desenvainó el martillo y fue a por ella. Dieciocho, crítico, dieciséis de daño, y la reventó contra el suelo:
+En su siguiente turno desenvainó el martillo y fue a por ese mitflit. Un solo golpe, y lo incrustó contra el suelo:
 
 > «Tierra eres y en tierra te vas a convertir.»
 
-Un ciempiés le devolvió un crítico; pasó la fortaleza con un diecinueve y el escudo absorbió parte del golpe.
+Un ciempiés le devolvió una mordida feroz, y la aguantó a pie firme tras el escudo.

@@ -88,6 +88,6 @@ Con su conjuro de maestro del saber estudió el emblema de los amuletos: no le s
 
 ## Sesión del 20 de diciembre de 2026 — Ha sido por flipado
 
-Estaba tirado en el fondo del agujero y, como semielfo, sin ver nada. Se levantó, sacó el arco y disparó al mitflit: catorce, fallo, hasta que el Narrador cayó en que al levantarse se había quitado los penalizadores y le dejó repetir. Crítico, doce de daño, y el bicho aguantó.
+Estaba tirado en el fondo del agujero y, como semielfo, sin ver nada. Se levantó, sacó el arco y le clavó al mitflit una flecha que lo atravesó de parte a parte; el bicho aguantó, furioso.
 
-En la segunda ronda le clavó dos flechas más —hecho un alfiletero y aún vivo— y se puso a cantar su himno valeroso, que da un más uno a todo el grupo. Fue lo que sumó al golpe con el que Dain reventó a la criatura que tenía delante.
+Después le clavó dos flechas más —hecho un alfiletero y aún vivo— y se puso a cantar su himno valeroso, que levantó el ánimo de todo el grupo justo antes de que Dain reventara a un mitflit contra el suelo.

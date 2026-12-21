@@ -88,6 +88,6 @@ Ante los cadáveres del sicomoro tiró dos veces gracias al conjuro de Laughlin 
 
 ## Sesión del 20 de diciembre de 2026 — Ha sido por flipado
 
-Bajó la primera parte del combate enrollado en la cuerda, sin ver ni oír lo que pasaba abajo. Quiso lanzar ignición como una bengala para iluminar el pozo y el Narrador se lo impidió: sin nada a la vista no hay objetivo. En cuanto la luz de Nali llegó al fondo, lanzó un arco eléctrico contra un mitflit y un ciempiés delante de Durgan, y los dos fallaron la salvación. Sin saberlo, eso acabó con el intento de Durgan de hablar con ellos.
+Pasó el principio del combate colgado a media cuerda, sin ver ni oír lo que pasaba abajo. En cuanto la luz de Nali llegó al fondo, lanzó un arco eléctrico que alcanzó de lleno a un mitflit y a un ciempiés delante de Durgan. Sin saberlo, eso acabó con el intento de Durgan de hablar con ellos.
 
-Lo repitió en la segunda ronda y esta vez los dos la pasaron. Tark lo dejó por fin en el suelo de la cueva, y los tres ataques que le cayeron nada más llegar fallaron todos.
+Lo repitió poco después, y esta vez los dos se apartaron a tiempo. Tark lo dejó por fin en el suelo de la cueva, y esquivó todo lo que le lanzaron nada más llegar.

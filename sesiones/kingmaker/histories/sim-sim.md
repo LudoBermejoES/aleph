@@ -84,8 +84,8 @@ Hizo la equivalencia de las nueve botellas de licor de hierbas —cincuenta y si
 
 ## Sesión del 20 de diciembre de 2026 — Ha sido por flipado
 
-Estaba arriba sujetando la cuerda. Le preguntó a Tark si podía él solo con Gael, la soltó y encendió una antorcha. En la segunda ronda no aguantó más: le dijo a Tark que sujetara, que bajaba, y se lanzó por la cuerda haciendo acrobacias como un monje. Sacó un once contra quince, falló los reflejos para agarrarse a un saliente con un trece, y cayó los quince metros enteros.
+Estaba arriba sujetando la cuerda. Le preguntó a Tark si podía él solo con Gael, la soltó y encendió una antorcha. Luego no aguantó más: le dijo a Tark que sujetara, que bajaba, y se lanzó por la cuerda haciendo acrobacias como un monje. A mitad de camino se le escapó la cuerda, buscó un saliente que no encontró, y cayó los quince metros enteros.
 
 > «La verdad que ha sido por flipado.»
 
-Quedó tumbado en el suelo de la cueva con siete puntos de vida —«una escena del Coyote», según él— y lo último que pasó en la sesión fue que el único mitflit intacto se ensañó con él y lo dejó a un punto de vida.
+Quedó despatarrado en el suelo de la cueva —«una escena del Coyote», según él— y lo último que pasó en la sesión fue que un mitflit se ensañó con él y lo dejó a un hilo de la muerte.

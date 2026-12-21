@@ -123,6 +123,11 @@ Sin el `--subcampaign` la sesión queda en la subcampaña por defecto. Compruéb
 - Usa siempre **nombres de personajes**, nunca nombres de jugadores.
 - Las notas manuales son la fuente de verdad narrativa. Las notas AI completan detalles de diálogo y momentos concretos que las manuales omiten.
 - Trata a Ludo Bermejo como el narrador/DM, no como un jugador más.
+- **Cinematográfico, sin dados** (el DJ, 2026-12-21): cuenta lo que pasa en la ficción, como una
+  película, nunca la mecánica. Nada de tiradas, cifras, dificultades, críticos, salvaciones, puntos de
+  vida, bonos ni estados de reglas («torpe 2»): solo lo que queda en la narrativa («la flecha le
+  atraviesa de parte a parte», «lo deja a un hilo de la muerte»). Vale igual para los historiales y el
+  estado actual de cada personaje.
 
 Guarda el resumen en el fichero local, **dentro del repo**:
 

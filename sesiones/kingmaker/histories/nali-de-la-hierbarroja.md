@@ -72,6 +72,6 @@ Cocinó las dos noches: una comida contundente que acabó con una semana de indi
 
 ## Sesión del 20 de diciembre de 2026 — Ha sido por flipado
 
-Desde arriba, lanzó su truco de luz hacia el fondo del agujero, y fue ese punto de luz lo que permitió a Gael ver y empezar el combate.
+Desde arriba, lanzó su luz hacia el fondo del agujero, y fue ese punto brillante lo que permitió a Gael ver y empezar el combate.
 
-Había dejado claro que no pensaba bajar, y cambió de idea cuando Sim Sim se cayó. Intentó curarle a distancia y no le llegaba: nueve metros de alcance contra quince de pozo. Lanzó una lanza divina a uno de los ciempiés, que acertó con un dieciséis, y preparó el arco. Cuando Tark le dijo que se quedara arriba, contestó que se le iba a morir Sim Sim, y empezó a bajar por la cuerda.
+Había dejado claro que no pensaba bajar, y cambió de idea cuando Sim Sim se cayó. Intentó curarle desde arriba, pero estaba demasiado lejos. Lanzó una lanza divina que alcanzó de lleno a uno de los ciempiés y preparó el arco. Cuando Tark le dijo que se quedara arriba, contestó que se le iba a morir Sim Sim, y empezó a bajar por la cuerda.

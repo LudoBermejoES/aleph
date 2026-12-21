@@ -96,6 +96,6 @@ Dejó claro que solo su familia puede llamarle salvaje, y que a cualquier otro l
 
 ## Sesión del 20 de diciembre de 2026 — Ha sido por flipado
 
-Se quedó arriba sujetando la cuerda con Sim Sim, como uno de los dos fuertes. Cuando Sim Sim le preguntó si podía él solo con Gael, contestó que sí, que era pequeño, y siguió bajándolo a pulso con un dieciocho en atletismo. Cuando Sim Sim se tiró por la cuerda, se la sujetó.
+Se quedó arriba sujetando la cuerda con Sim Sim. Cuando Sim Sim le preguntó si podía él solo con Gael, contestó que sí, y siguió bajándolo a pulso. Cuando Sim Sim se tiró por la cuerda, se la sujetó.
 
 Terminó de dejar a Gael en el suelo y le dijo a Nali que se quedara arriba; ella no quiso, por Sim Sim, así que enrolló la cuerda y empezó a bajarla a ella.
