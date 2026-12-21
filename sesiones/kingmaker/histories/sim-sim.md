@@ -84,7 +84,7 @@ Hizo la equivalencia de las nueve botellas de licor de hierbas —cincuenta y si
 
 ## Sesión del 20 de diciembre de 2026 — Ha sido por flipado
 
-Estaba arriba sujetando la cuerda. Le preguntó a Tark si podía él solo con Gael, la soltó y encendió una antorcha. Luego no aguantó más: le dijo a Tark que sujetara, que bajaba, y se lanzó por la cuerda haciendo acrobacias como un monje. A mitad de camino se le escapó la cuerda, buscó un saliente que no encontró, y cayó los quince metros enteros.
+Estaba arriba sujetando la cuerda. Le preguntó a Tark si podía él solo con Gael, la soltó y encendió una antorcha. Luego no aguantó más: le dijo a Tark que sujetara, que bajaba, y se lanzó pozo abajo sin cuerda, saltando de saliente en saliente y haciendo piruetas como un monje. En el primer saliente resbaló, buscó otro que no encontró, y cayó los quince metros enteros.
 
 > «La verdad que ha sido por flipado.»
 
