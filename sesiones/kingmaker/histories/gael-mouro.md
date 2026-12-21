@@ -85,3 +85,9 @@ Del botín, lo único que le llamó la atención fue la tienda de buena calidad,
 Preguntó a los prisioneros si había más campamentos como el de Kressle, y se miraron antes de contestar que sí, y que luego no sabían. Fue el que más insistió en ir antes a por los gremlins, para coger soltura en el terreno y algo de experiencia antes de asaltar un fuerte. Falló el saber de hadas con un diez, y después cayó en que tiene un conjuro para invocar gremlins y un dragón feérico de familiar del que nunca se acuerda.
 
 Ante los cadáveres del sicomoro tiró dos veces gracias al conjuro de Laughlin y sacó un veintidós, crítico: identificó al mitflit, el más pequeño y despreciado de los gremlins, y le volvió de golpe un conocimiento enciclopédico de la especie —su odio a sí mismos, los bichos que crían, su debilidad al hierro frío—. Examinó el árbol y concluyó que se muere desde las raíces. Llevaba toda la sesión pidiendo que lo bajaran por el agujero como una morcilla, y la sesión terminó con él a media cuerda.
+
+## Sesión del 20 de diciembre de 2026 — Ha sido por flipado
+
+Bajó la primera parte del combate enrollado en la cuerda, sin ver ni oír lo que pasaba abajo. Quiso lanzar ignición como una bengala para iluminar el pozo y el Narrador se lo impidió: sin nada a la vista no hay objetivo. En cuanto la luz de Nali llegó al fondo, lanzó un arco eléctrico contra un mitflit y un ciempiés delante de Durgan, y los dos fallaron la salvación. Sin saberlo, eso acabó con el intento de Durgan de hablar con ellos.
+
+Lo repitió en la segunda ronda y esta vez los dos la pasaron. Tark lo dejó por fin en el suelo de la cueva, y los tres ataques que le cayeron nada más llegar fallaron todos.

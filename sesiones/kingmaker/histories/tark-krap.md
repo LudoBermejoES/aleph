@@ -93,3 +93,9 @@ Saqueó el cuerpo: dos hachas corrientes, una armadura mala, un amuleto y una po
 Los dos prisioneros seguían aterrados por su veinticuatro en intimidación de la sesión anterior, y Laughlin lo usó de amenaza: o hablaban, o les ponía a cantar con el goblin. Su propuesta para ellos fue la más práctica: llevarlos al fuerte y que lucharan del lado del grupo, porque si los veían con ellos los iban a matar igual. Cortarles el cuello le parecía feo.
 
 Dejó claro que solo su familia puede llamarle salvaje, y que a cualquier otro le corta la cabeza; el grupo entendió que ellos entran en la familia. Votó por no atravesar el bosque, porque tiene bichos. Camufló el campamento la segunda noche y, en el sicomoro, se quedó arriba con Sim Sim, los dos fuertes, para descolgar a los demás. Le prometió al enano llevarlo de la mano si la mina le agobiaba.
+
+## Sesión del 20 de diciembre de 2026 — Ha sido por flipado
+
+Se quedó arriba sujetando la cuerda con Sim Sim, como uno de los dos fuertes. Cuando Sim Sim le preguntó si podía él solo con Gael, contestó que sí, que era pequeño, y siguió bajándolo a pulso con un dieciocho en atletismo. Cuando Sim Sim se tiró por la cuerda, se la sujetó.
+
+Terminó de dejar a Gael en el suelo y le dijo a Nali que se quedara arriba; ella no quiso, por Sim Sim, así que enrolló la cuerda y empezó a bajarla a ella.

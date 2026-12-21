@@ -81,3 +81,11 @@ Descubrió además que el conjuro de curación que se pilló al subir de nivel �
 Volvió a leer el resumen de la sesión anterior y, en la discusión sobre los prisioneros, fue el partidario de soltarlos: eran unos mindundis. Cuando nadie supo qué era un gremlin estrenó recordar conocimiento, una habilidad que nunca había usado, y pifió: desde entonces está convencido de que un gremlin es un dragón del tamaño de un carromato, y nadie ha conseguido sacarlo de ahí.
 
 Hizo la equivalencia de las nueve botellas de licor de hierbas —cincuenta y siete— y a las cinco y media de la mañana seguía con sus katas. Descubrió que no tiene supervivencia sino subsistir, que no sirve para cazar. Caminando hacia el sicomoro con la vista en el cielo, buscando dragones voladores, tropezó con el primer cadáver de kobold. Encontró con un veinticuatro en percepción la entrada entre las raíces, y se quedó arriba con Tark para descolgar al resto.
+
+## Sesión del 20 de diciembre de 2026 — Ha sido por flipado
+
+Estaba arriba sujetando la cuerda. Le preguntó a Tark si podía él solo con Gael, la soltó y encendió una antorcha. En la segunda ronda no aguantó más: le dijo a Tark que sujetara, que bajaba, y se lanzó por la cuerda haciendo acrobacias como un monje. Sacó un once contra quince, falló los reflejos para agarrarse a un saliente con un trece, y cayó los quince metros enteros.
+
+> «La verdad que ha sido por flipado.»
+
+Quedó tumbado en el suelo de la cueva con siete puntos de vida —«una escena del Coyote», según él— y lo último que pasó en la sesión fue que el único mitflit intacto se ensañó con él y lo dejó a un punto de vida.

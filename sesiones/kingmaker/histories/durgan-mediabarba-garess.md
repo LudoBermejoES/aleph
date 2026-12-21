@@ -83,3 +83,9 @@ Fue él quien, terminado el combate, empezó a sacarle al prisionero lo que de v
 Fue el más firme en no soltar a los prisioneros hasta haber terminado: soltarlos era mandarlos a dar el aviso. Les ofreció quedarse atados a un árbol en la espesura, a la espera de los lobos, y le preguntó a Nali si algún hereje de su culto podía ser el hombre que controla al Astado. Prefería ir directamente al fuerte: no le gustan las minas, huelen a cerrado.
 
 Montó el campamento la primera noche y cazó con éxito la segunda. En el camino al sicomoro fue delante: con quince en percepción se quedó con el pie en el aire sobre una trampa de lazo, y llevó al grupo por un sendero limpio entre las demás. Buscó sin suerte una entrada en la base de la colina y apuntó que el árbol podía estar hueco. Fue el primero en bajar al agujero, y el único de los tres primeros que llegó abajo de pie. Lo último que hizo fue ver unos ojitos, y otros, y otros —dos ciempiés gigantes y un mitflit— y sacar la cantimplora para rociarlos de agua.
+
+## Sesión del 20 de diciembre de 2026 — Ha sido por flipado
+
+Abajo, de pie y con la ballesta preparada, fue el único que intentó hablar antes de pelear. Se acordó de lo que Gael contó de los mitflits —que no soportan que los traten como inferiores—, vertió el agua de la cantimplora en el suelo y les dijo: «Antes de empezar quiero darle este tributo a vuestro árbol sagrado, señores». Las criaturas se quedaron mirando el charco, pero Gael, que no había oído nada, abrió las hostilidades.
+
+Siguió diciendo que venían en son de paz mientras los ataques le rebotaban en la armadura. Disparó la ballesta y sacó un crítico, pero los dados de ocho le dieron tres: le hizo poquita cosa al bicho. La sesión terminó con él a punto de recargar.

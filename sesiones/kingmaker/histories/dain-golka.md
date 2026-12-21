@@ -69,3 +69,13 @@ En el vendaval sacó un dieciocho en Supervivencia y encontró refugio para su g
 Volvió a la mesa después de una sesión fuera, protestando porque los PX se reparten cuando él no está. Planteó qué hacer con los prisioneros —llevárselos y arriesgarse a que gritaran para congraciarse con el Astado, o dejarlos atados a su suerte— y se apuntó a los gremlins: una mina es información importante.
 
 En el sicomoro revisó todo lo que colgaba de las ramas bajas en busca del anillo de Svetlana: basura. Lo bajaron el primero por el agujero, con su visión en la oscuridad: olió la carroña, oyó las risas más cerca, calculó unos quince metros con un túnel abajo y pidió que lo subieran. En la bajada de verdad falló el atletismo y se cayó seis metros: nueve puntos de daño, más de lo que le habían hecho en toda la campaña.
+
+## Sesión del 20 de diciembre de 2026 — Ha sido por flipado
+
+Empezó la sesión boca abajo en el fondo del agujero, sin nada en las manos. Se levantó, desenfundó su escudo de acero y lo alzó justo a tiempo de ver rebotar tres ataques y los del ciempiés. Un mitflit le rodeó de canicas y, con un trece en reflejos contra dieciséis, se quedó torpe 2. Cuando la otra criatura le golpeó, el escudo se tragó el primer golpe y Dain estrenó el bloqueo agresivo de su nuevo nivel: la dejó desprevenida.
+
+En su siguiente turno desenvainó el martillo y fue a por ella. Dieciocho, crítico, dieciséis de daño, y la reventó contra el suelo:
+
+> «Tierra eres y en tierra te vas a convertir.»
+
+Un ciempiés le devolvió un crítico; pasó la fortaleza con un diecinueve y el escudo absorbió parte del golpe.
