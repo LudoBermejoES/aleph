@@ -67,6 +67,14 @@ const SETUP_WAIT_MS = 60_000
  */
 export async function registerAndLogin(page: Page, name: string = 'E2E User'): Promise<string> {
   const email = `e2e-${Date.now()}-${Math.random().toString(36).slice(2, 6)}@example.com`
+  // Nuxt >=4.7 docks a dev-only error badge bottom-right, over the floating dice button.
+  await page.addInitScript(() => {
+    addEventListener('DOMContentLoaded', () => {
+      const s = document.createElement('style')
+      s.textContent = 'nuxt-error-overlay-badge{display:none!important}'
+      document.head.append(s)
+    })
+  })
   await gotoWithRetry(page, `${BASE}/register`)
   await page.waitForSelector('form', { timeout: SETUP_WAIT_MS })
   await page.fill('#name', name)
