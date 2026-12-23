@@ -69,15 +69,16 @@ The campaign currently has 11 characters and 40+ relations. Graph is already har
 ### 4. Edge color by relation type slug
 
 **Decision**: Extend the graph API to include `relationTypeSlug` per edge. Map slugs to a categorical palette:
-| Slug | Color | Hex |
-|------|-------|-----|
-| ally | Green | #22c55e |
-| enemy | Red | #ef4444 |
-| rival | Orange | #f97316 |
-| mentor | Amber | #f59e0b |
-| family:\* | Blue | #3b82f6 |
-| romantic/spouse | Pink | #ec4899 |
-| custom | Gray | #9ca3af |
+
+| Slug            | Color  | Hex     |
+| --------------- | ------ | ------- |
+| ally            | Green  | #22c55e |
+| enemy           | Red    | #ef4444 |
+| rival           | Orange | #f97316 |
+| mentor          | Amber  | #f59e0b |
+| family:\*       | Blue   | #3b82f6 |
+| romantic/spouse | Pink   | #ec4899 |
+| custom          | Gray   | #9ca3af |
 
 Override the current `computeAttitudeColor` approach for the campaign-wide graph. The character detail page keeps attitude-based coloring (it shows one character's perspective).
 

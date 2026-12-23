@@ -14,8 +14,10 @@
     <span v-else>
       {{ $t('collaboration.editingWith') }}
       <span v-for="(peer, i) in peers" :key="peer.clientId">
-        <span :style="{ color: peer.color }" class="font-medium">{{ peer.name }}</span
-        ><span v-if="i < peers.length - 1">, </span>
+        <span :style="{ color: peer.color }" class="font-medium">{{ peer.name }}</span><span
+          v-if="i < peers.length - 1"
+          >,
+        </span>
       </span>
     </span>
   </div>

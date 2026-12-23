@@ -66,14 +66,7 @@ interface TemplateField {
   label: string
   key: string
   fieldType:
-    | 'text'
-    | 'textarea'
-    | 'number'
-    | 'date'
-    | 'checkbox'
-    | 'select'
-    | 'entity_reference'
-    | 'section'
+    'text' | 'textarea' | 'number' | 'date' | 'checkbox' | 'select' | 'entity_reference' | 'section'
   optionsJson: string | null
   sortOrder: number
 }

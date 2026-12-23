@@ -9,14 +9,7 @@ import { describe, it, expect } from 'vitest'
  */
 
 type FieldType =
-  | 'text'
-  | 'textarea'
-  | 'number'
-  | 'date'
-  | 'checkbox'
-  | 'select'
-  | 'entity_reference'
-  | 'section'
+  'text' | 'textarea' | 'number' | 'date' | 'checkbox' | 'select' | 'entity_reference' | 'section'
 
 interface TemplateField {
   id: string

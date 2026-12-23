@@ -43,14 +43,15 @@ Key differences from calendar-sync:
 **Backup before deploy** — copy `data/`, `content/`, `logs/`, and `.env` to a timestamped backup dir. Keep last 3 backups.
 
 **GitHub Secrets needed:**
-| Secret | Purpose |
-|--------|---------|
-| `SSH_HOST` | Server hostname/IP |
-| `SSH_USERNAME` | SSH user (e.g. `www-data` or deploy user) |
-| `SSH_KEY` | Private SSH key for authentication |
-| `SSH_PORT` | SSH port (default 22) |
-| `BETTER_AUTH_SECRET` | better-auth session secret |
-| `BETTER_AUTH_URL` | Public URL (`https://aleph.ludobermejo.es`) |
+
+| Secret               | Purpose                                     |
+| -------------------- | ------------------------------------------- |
+| `SSH_HOST`           | Server hostname/IP                          |
+| `SSH_USERNAME`       | SSH user (e.g. `www-data` or deploy user)   |
+| `SSH_KEY`            | Private SSH key for authentication          |
+| `SSH_PORT`           | SSH port (default 22)                       |
+| `BETTER_AUTH_SECRET` | better-auth session secret                  |
+| `BETTER_AUTH_URL`    | Public URL (`https://aleph.ludobermejo.es`) |
 
 **Health check endpoint** — simple `GET /api/health` returning `{ status: 'ok', timestamp }`. Used by Nginx for `proxy_pass` health verification and by monitoring.
 

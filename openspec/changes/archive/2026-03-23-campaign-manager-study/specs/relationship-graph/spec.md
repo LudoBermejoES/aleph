@@ -23,25 +23,25 @@ The system SHALL support creating typed, bidirectional connections between any t
 #### Scenario: Built-in relation types
 
 - GIVEN the system defines these relation types with default labels:
-  | Type | Forward Label | Reverse Label |
-  |------|--------------|---------------|
-  | ally | ally of | ally of |
-  | enemy | enemy of | enemy of |
-  | rival | rival of | rival of |
-  | mentor | mentor of | student of |
-  | family:parent | parent of | child of |
-  | family:sibling | sibling of | sibling of |
-  | family:spouse | spouse of | spouse of |
-  | member_of | member of | has member |
-  | leader_of | leader of | led by |
-  | located_in | located in | contains |
-  | owns | owns | owned by |
-  | created_by | created by | creator of |
-  | occurred_at | occurred at | site of |
-  | worships | worships | worshipped by |
-  | allied_with | allied with | allied with |
-  | at_war_with | at war with | at war with |
-  | custom | (user-defined) | (user-defined) |
+  | Type           | Forward Label  | Reverse Label  |
+  | -------------- | -------------- | -------------- |
+  | ally           | ally of        | ally of        |
+  | enemy          | enemy of       | enemy of       |
+  | rival          | rival of       | rival of       |
+  | mentor         | mentor of      | student of     |
+  | family:parent  | parent of      | child of       |
+  | family:sibling | sibling of     | sibling of     |
+  | family:spouse  | spouse of      | spouse of      |
+  | member_of      | member of      | has member     |
+  | leader_of      | leader of      | led by         |
+  | located_in     | located in     | contains       |
+  | owns           | owns           | owned by       |
+  | created_by     | created by     | creator of     |
+  | occurred_at    | occurred at    | site of        |
+  | worships       | worships       | worshipped by  |
+  | allied_with    | allied with    | allied with    |
+  | at_war_with    | at war with    | at war with    |
+  | custom         | (user-defined) | (user-defined) |
 - WHEN a user creates a connection
 - THEN they can select a built-in type (which pre-fills labels) or choose "custom" and provide their own labels
 

@@ -46,15 +46,15 @@ The system SHALL color graph edges based on the relation type slug, using a cons
 - **GIVEN** edges in the graph with various relation type slugs
 - **WHEN** the campaign graph is rendered
 - **THEN** edges are colored according to this mapping:
-  | Slug pattern | Color | Hex |
-  |---|---|---|
-  | ally, allied_with | Green | #22c55e |
-  | enemy, at_war_with | Red | #ef4444 |
-  | rival | Orange | #f97316 |
-  | mentor | Amber | #f59e0b |
-  | family:\* | Blue | #3b82f6 |
-  | family:spouse | Pink | #ec4899 |
-  | custom | Gray | #9ca3af |
+  | Slug pattern       | Color  | Hex     |
+  | ------------------ | ------ | ------- |
+  | ally, allied_with  | Green  | #22c55e |
+  | enemy, at_war_with | Red    | #ef4444 |
+  | rival              | Orange | #f97316 |
+  | mentor             | Amber  | #f59e0b |
+  | family:\*          | Blue   | #3b82f6 |
+  | family:spouse      | Pink   | #ec4899 |
+  | custom             | Gray   | #9ca3af |
 
 #### Scenario: Color legend is visible
 

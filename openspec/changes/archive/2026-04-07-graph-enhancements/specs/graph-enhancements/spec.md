@@ -42,16 +42,16 @@ The system SHALL apply distinct line styles (solid/dashed/dotted) and directiona
 - **GIVEN** edges rendered in the campaign graph
 - **WHEN** the graph loads
 - **THEN** edges receive line styles according to this mapping:
-  | Category | stroke-dasharray | Markers |
-  |---|---|---|
-  | ally / allied_with | none | arrow both ends |
-  | enemy / at_war_with | none | arrow both ends |
-  | rival | 8,4 | arrow both ends |
-  | mentor / student | none | arrow toward student end |
-  | family (all subtypes) | none | none |
-  | located_in / occurred_at | 2,4 | arrow toward location |
-  | owns / created_by | 8,4 | arrow toward owner |
-  | custom | none | arrow both ends |
+  | Category                 | stroke-dasharray | Markers                  |
+  | ------------------------ | ---------------- | ------------------------ |
+  | ally / allied_with       | none             | arrow both ends          |
+  | enemy / at_war_with      | none             | arrow both ends          |
+  | rival                    | 8,4              | arrow both ends          |
+  | mentor / student         | none             | arrow toward student end |
+  | family (all subtypes)    | none             | none                     |
+  | located_in / occurred_at | 2,4              | arrow toward location    |
+  | owns / created_by        | 8,4              | arrow toward owner       |
+  | custom                   | none             | arrow both ends          |
 - AND existing `RELATION_TYPE_COLORS` color coding is preserved alongside the line style
 
 #### Scenario: SVG markers defined in defs

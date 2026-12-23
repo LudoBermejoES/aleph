@@ -51,7 +51,7 @@
   - Integration: the bug was restored and the suite reported **15/15 GREEN, twice** (8s and 38s
     after the edit). That is not the guard failing — **`nuxt dev` does not hot-reload
     `server/api/**`**. After a server RESTART the same suite went **6/15 red**. Recorded in
-`CLAUDE.md`, because a mutation check run this way concludes the exact opposite of the truth.
+    `CLAUDE.md`, because a mutation check run this way concludes the exact opposite of the truth.
   - E2E: with the fan-out disabled, test 1 failed **on line 52**, at
     `[data-testid="entity-group-item"]` — the assertion, not the setup. Its sibling failed on a
     cold-page wait at line 85, which is NOT the mutation (it asserts absence, so it must survive

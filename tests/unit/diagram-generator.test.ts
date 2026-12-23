@@ -334,8 +334,7 @@ describe('generateFactionWeb', () => {
     } as any
     const result = generateFactionWeb(db, 'campaign-1', 'dm', 'user-1')
     const locationShape = result.shapes.find((s: { type: string }) => s.type === 'locationPin') as
-      | { props: Record<string, unknown> }
-      | undefined
+      { props: Record<string, unknown> } | undefined
     expect(locationShape).toBeDefined()
     expect(locationShape!.props.locationImageUrl).toBe('/img/keep.png')
   })

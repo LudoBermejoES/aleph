@@ -28,10 +28,7 @@ const attrs = useAttrs()
 const route = useRoute()
 
 type Audience =
-  | { kind: 'dm' }
-  | { kind: 'editor' }
-  | { kind: 'player'; ids: string[] }
-  | { kind: 'unknown' }
+  { kind: 'dm' } | { kind: 'editor' } | { kind: 'player'; ids: string[] } | { kind: 'unknown' }
 
 const audience = computed<Audience>(() => {
   const raw = [attrs.class, attrs.audience, attrs.role].filter(Boolean).join(' ')

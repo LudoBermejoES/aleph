@@ -11,14 +11,7 @@ import { describe, it, expect } from 'vitest'
 // --- Helpers mirroring component rendering logic ---
 
 type FieldType =
-  | 'text'
-  | 'textarea'
-  | 'number'
-  | 'date'
-  | 'checkbox'
-  | 'select'
-  | 'entity_reference'
-  | 'section'
+  'text' | 'textarea' | 'number' | 'date' | 'checkbox' | 'select' | 'entity_reference' | 'section'
 
 interface TemplateField {
   id: string

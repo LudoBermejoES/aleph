@@ -12,12 +12,7 @@ export type PermissionEffect = 'allow' | 'deny'
 export type Visibility = 'public' | 'members' | 'editors' | 'dm_only' | 'private' | 'specific_users'
 
 export type NamedPermission =
-  | 'quest_keeper'
-  | 'lore_keeper'
-  | 'cartographer'
-  | 'shopkeeper'
-  | 'chronicler'
-  | 'treasurer'
+  'quest_keeper' | 'lore_keeper' | 'cartographer' | 'shopkeeper' | 'chronicler' | 'treasurer'
 
 export const ROLE_HIERARCHY: Record<CampaignRole, number> = {
   dm: 5,
