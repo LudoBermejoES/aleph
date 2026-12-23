@@ -1041,8 +1041,8 @@ function placeGalleryImage(
     place: (destPath: string) => void
   },
 ): string | null {
-  let entityType: 'locations' | 'characters' | 'organizations' | null = null
-  let ext: string | null = null
+  let entityType: 'locations' | 'characters' | 'organizations'
+  let ext: string
 
   const locMatch = args.entryName.match(LOCATION_GALLERY_ENTRY_RE)
   const charMatch = args.entryName.match(CHARACTER_GALLERY_ENTRY_RE)

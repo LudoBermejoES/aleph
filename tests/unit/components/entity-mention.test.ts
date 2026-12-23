@@ -67,6 +67,7 @@ describe('Entity-link markdown rendering', () => {
 describe('Suggestion list behavior', () => {
   it('selected index resets when items change', () => {
     let selectedIndex = 2
+    expect(selectedIndex).toBe(2)
     const items = [{ id: '1' }, { id: '2' }]
     // When items change, reset to 0
     selectedIndex = 0

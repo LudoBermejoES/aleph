@@ -1,5 +1,6 @@
 /** @jsxImportSource react */
-import React, { useState } from 'react'
+import type React from 'react'
+import { useState } from 'react'
 import { BaseBoxShapeUtil, type TLBaseShape, HTMLContainer, type RecordProps, T } from 'tldraw'
 import { useImageAspectFit } from './useImageAspectFit'
 

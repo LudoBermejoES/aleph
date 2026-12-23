@@ -199,7 +199,7 @@ async function createCurrencies(campaignId) {
   console.log('\n--- Creando monedas PF2e ---')
 
   // Check if currencies endpoint exists
-  let existing = []
+  let existing
   try {
     existing = (await alephFetch(`/api/campaigns/${campaignId}/currencies`)) || []
   } catch {

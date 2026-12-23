@@ -200,6 +200,7 @@ describe('TemplateFieldsDisplay rendering logic', () => {
     it('template stays null on fetch error — no fields rendered', () => {
       // Simulates the catch block: template.value = null
       let template: { fields: TemplateField[] } | null = { fields: [] }
+      expect(template).not.toBeNull()
       try {
         throw new Error('404 Not Found')
       } catch {
