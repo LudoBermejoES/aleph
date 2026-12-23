@@ -12,7 +12,7 @@ tldraw's shape system renders with React components, so Aleph embeds a small Rea
 
 The React tree is mounted into a Vue component: `TldrawCanvas.vue` (Vue) mounts `TldrawWrapper.tsx` (React) through a small portal. From the rest of the app's perspective, it's just a Vue component with props and events.
 
-> If you change the React integration, the failure modes are subtle: `.tsx` silently compiled as Vue JSX, or HMR breaking in dev only. Keep `@vitejs/plugin-react-swc` (it already supports a wide Vite range) and don't bump `@vitejs/plugin-react` to a version that requires a newer Vite than Nuxt ships.
+> If you change the React integration, the failure modes are subtle: `.tsx` silently compiled as Vue JSX, or HMR breaking in dev only. Keep `@vitejs/plugin-react-swc` (it already supports a wide Vite range). `@vitejs/plugin-react` was an unused devDependency and was removed in December 2026: Nuxt 4.7 brought Vite 8, its 4.x peer range stopped at Vite 7, and the server's `npm ci --production` failed with `ERESOLVE` on it.
 
 ## 2. Custom RPG shapes
 
