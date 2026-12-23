@@ -105,6 +105,21 @@ export default defineNuxtConfig({
       ],
     },
   },
+  hooks: {
+    // Nuxt 4.7 auto-imports `$fetch` from `#build/fetch`, bound once at load. plugins/csrf.client.ts
+    // swaps `globalThis.$fetch` for one that adds X-CSRF-Token, so `$fetch` must stay a global read
+    // at call time or every POST/PUT/PATCH/DELETE from the app answers 403 "CSRF token mismatch".
+    'imports:sources'(sources) {
+      for (const source of sources) {
+        if (source.from === '#build/fetch') {
+          source.imports = source.imports.filter(
+            (i) => (typeof i === 'string' ? i : i.name) !== '$fetch',
+          )
+        }
+      }
+    },
+  },
+
   ssr: false, // SPA mode -- avoids SSR crashes from client-only libs (leaflet, v-network-graph)
   pages: true,
 
