@@ -165,6 +165,9 @@
     },
     "js-beautify": {
       "glob": "^14.0.9"
+    },
+    "@huggingface/transformers": {
+      "sharp": "$sharp"
     }
   }
 }
