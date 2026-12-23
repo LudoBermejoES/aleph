@@ -730,7 +730,7 @@ function onAlephOpenMap(e: Event) {
   mapModalOpen.value = true
 }
 
-function onDocMouseDown(e: MouseEvent) {
+function onDocPointerDown(e: PointerEvent) {
   if (!popoverVisible.value) return
   const popoverEl = document.querySelector('[data-testid="entity-popover"]')
   if (popoverEl && !popoverEl.contains(e.target as Node)) {
@@ -743,7 +743,9 @@ onMounted(() => {
   window.addEventListener('aleph:entity-preview', onAlephEntityPreview)
   window.addEventListener('aleph:navigate', onAlephNavigate)
   window.addEventListener('aleph:open-map', onAlephOpenMap)
-  document.addEventListener('mousedown', onDocMouseDown, { capture: true })
+  // pointerdown, not mousedown: tldraw >=5.7 opens the popover on the 2nd pointerdown of a double
+  // click, and the mousedown that follows it would close it again at once.
+  document.addEventListener('pointerdown', onDocPointerDown, { capture: true })
   document.addEventListener('pointermove', onDocPointerMove, { passive: true })
 })
 
@@ -751,7 +753,7 @@ onUnmounted(() => {
   window.removeEventListener('aleph:entity-preview', onAlephEntityPreview)
   window.removeEventListener('aleph:navigate', onAlephNavigate)
   window.removeEventListener('aleph:open-map', onAlephOpenMap)
-  document.removeEventListener('mousedown', onDocMouseDown, { capture: true })
+  document.removeEventListener('pointerdown', onDocPointerDown, { capture: true })
   document.removeEventListener('pointermove', onDocPointerMove)
   if (presenceInterval) {
     clearInterval(presenceInterval)
